@@ -28,9 +28,7 @@ project:
         - file: qtclass/index.md
         - title: 社会招生
           children:
-            - file: qtclass/public/index.md
-            - file: qtclass/public/vibe-coding-free.md
-            - file: qtclass/public/vibe-coding-paid.md
+            - file: qtclass/public/vibe-coding.md
             - file: qtclass/public/vibe-creating-free.md
             - file: qtclass/public/vibe-working-free.md
     - title: 量潮云

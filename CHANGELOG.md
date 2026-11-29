@@ -1,3 +1,7 @@
+- vibe-coding.md 补内容：学完的版本可上线、可写作品集；门槛写明（无需自备电脑与编程基础，有 workbuddy 账号即可）；服务模式写明自学免费、付费含教学，VIP 量化为专属服务群 + 最多 2 次一对一（每次 1 小时）
+- vibe-coding.md 按读者评审修正：时间表改有序列表；换皮改白话（改造游戏）；Phase 1 补「入门阶段前两课」；服务模式去重，VIP 注明具体安排报名时确认
+- vibe-coding.md 两处修正：报名邮箱改为付费渠道 class@quanttide.com（免费渠道沿用 class@quanttide.cn，两组分开）；班级表述改为「12 月第 1 期」
+- 合并 qtclass/public/index.md 至 vibe-coding.md：故事背景与助教机制并入「课程亮点和内容」节，单独定价口径并入末尾，删除 index.md；qtclass/index.md 链接与 myst.yml、README 同步
 - intro/product-beta.md 改名 product.md（myst 入口同步），修复三处表述：转型句去「艰难」并消「转型…转型」重复、收尾句「建设试错成本」改「降低试错成本和 AI 费用」、删「将会开始启动」冗余动词
 - 入口页主营业务口径修正（用户裁决：招聘不是业务、云是）：撤「量潮招聘」条，补「量潮云：AI 原生云服务」，与首段四业务口径对齐
 - 归位 context 草稿：default/brochure/product-beta.md（四 Lite 公测公告），入 intro/（myst 入口同步）
@@ -7,6 +11,8 @@
 - 新增 vibe-working-free.md、vibe-teaching-free.md（AI办公班、AI教学班宣传页）：两班未开班，申请节写明开班时公布窗口与限额、报名按「交成品」验收；myst 入口同步
 - 免费招募两页改申请要求：四问邮件改为「交成品」——按 Lite 第 1 课交上线网址 / 第一张图，正文只写怎么做出来的与卡在哪一步；免费学员不动手是本轮观察到的问题，入口改按结果验收
 - qtclass/public 改名与新增：free.md → vibe-coding-free.md、paid.md → vibe-coding-paid.md（git mv 留史），新增 vibe-creating-free.md（AI创意班免费招募，沿用「你会得到什么 / 如何申请」两节）；myst 入口与 index 引用同步
+- 重组 qtclass/public/ 课程页：删除 vibe-coding-free.md，vibe-coding-paid.md 更名 vibe-coding.md 并按「课程亮点和内容 / 班级及时间表 / 服务模式（含 VIP）/ 报名方式」四节重排（12 月班：99 元、VIP 888、最多 20 人，开课前可退款）；删除与 vibe-coding.md 重复的 paid.md；index.md 报名入口、myst.yml（新增 vibe-creating-free、vibe-working-free）、README 同步
+- 调整 qtclass/public/ 三页为 12 月班口径：一周课（12 月 1-3 号报名、4 号开课直播、7/10 号验收、11 号总结直播，晚于 4 号报名看录屏），课程内容为 Phase 1 课时 1-2，主卖点改为「不教语法、换皮摆摊游戏」，价格调整为 99 元（VIP 888），报名流程改为玩官方游戏、把理解发到 class@quanttide.com 后付款入群，开课前可退款，每期最多 20 人；free.md 免费学员页不动
 - 重构 qtclass/public.md 为 public/ 三页，统一为「你会得到什么 / 如何申请」两节招募文案：index.md 课程介绍与两种参与方式总览；free.md 免费学员招募（对象为在校生、报名通道 11 月 23 日起开放、一周试学三档去向（实训基地录取 / 留作免费学员 / 退出班级）、邮件访谈式申请，标题示例「AI编程+张三」）；paid.md 付费课程报名（基础 199 / VIP 888、无考核一个月到期为止、报名表单从公众号「阅读原文」进入）；qtclass/index.md 链接、myst.yml、README 同步
 - 新增 qtclass/index.md「招生方式」节：社会招生与校企合作两条渠道——自工作手册 org.md 归位仅保留招生与准入，运营职责与共同契约不再保留
 - 调整 qtclass/public.md 对外口径：付费学员（基础课程与 VIP）学习周期统一为 1 个月（免费体验仍为 1 周）；全文移除表格，价格、名额改为文字表述；删除内部管理信息（实训基地与公司归属、固定助教岗位、逐步提高付费比例策略）
