@@ -1,3 +1,4 @@
+- qtclass/index.md 与 vibe-coding.md 链接标注：Lite 改为可点击链接，摆摊游戏网址标注「量潮模拟经营游戏」
 - vibe-coding.md 末尾补客服渠道说明：仅邮箱咨询（class@quanttide.com），公众号、小红书等不提供客服
 - vibe-coding.md 恢复退款（写进服务模式）：4 号开课直播开始之前可退
 - vibe-coding.md 定为招生公告：标题改「量潮课堂AI编程招生公告」，开头加 12 月 1 期开班招生句，收款二维码改为课程群二维码
