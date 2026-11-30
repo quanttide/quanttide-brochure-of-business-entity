@@ -1,3 +1,5 @@
+- `qtclass/classroom/index.md` 新增「课程是怎么设计的」：主线先有挑战→反馈驱动→不断循环；「从一件能上线的作品开始」补游戏作生产线一句
+- `qtclass/index.md` 成果段补多版本实例（学员部署版与互动小说版）
 - qtclass/public 改名 classroom（git mv 留史），新增 classroom/index.md「我们的课有什么不同」——从真实作品出发、实践课不怕公开、门槛是纸糊的、成果可核查、一群人一起做；qtclass/index.md 入口与 myst.yml、README 同步
 - qtclass/index.md 与 vibe-coding.md 链接标注：Lite 改为可点击链接，摆摊游戏网址标注「量潮模拟经营游戏」
 - vibe-coding.md 末尾补客服渠道说明：仅邮箱咨询（class@quanttide.com），公众号、小红书等不提供客服
