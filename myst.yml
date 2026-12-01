@@ -8,32 +8,22 @@ project:
   license: CC-BY-4.0
   toc:
     - file: index.md
-    - title: 公司简介
-      children:
-        - file: intro/index.md
-        - file: intro/culture.md
-        - file: intro/product.md
     - title: 量潮数据
       children:
         - file: qtdata/index.md
         - file: qtdata/who.md
         - file: qtdata/when.md
         - file: qtdata/what.md
+    - title: 量潮课堂
+      children:
+        - file: qtclass/public.md
+        - file: qtclass/index.md
+    - title: 量潮云
+      children:
+        - file: qtcloud/qtcloud-devops.md
     - title: 量潮咨询
       children:
         - file: qtconsult/what.md
         - file: qtconsult/how.md
-    - title: 量潮课堂
-      children:
-        - file: qtclass/index.md
-        - title: 社会招生
-          children:
-            - file: qtclass/classroom/index.md
-            - file: qtclass/classroom/vibe-coding.md
-            - file: qtclass/classroom/vibe-creating-free.md
-            - file: qtclass/classroom/vibe-working-free.md
-    - title: 量潮云
-      children:
-        - file: qtcloud/qtcloud-devops.md
 site:
   template: book-theme
