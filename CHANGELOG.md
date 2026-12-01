@@ -1,40 +1,16 @@
-- `qtclass/classroom/index.md` 新增「课程是怎么设计的」：主线先有挑战→反馈驱动→不断循环；「从一件能上线的作品开始」补游戏作生产线一句
-- `qtclass/index.md` 成果段补多版本实例（学员部署版与互动小说版）
-- qtclass/public 改名 classroom（git mv 留史），新增 classroom/index.md「我们的课有什么不同」——从真实作品出发、实践课不怕公开、门槛是纸糊的、成果可核查、一群人一起做；qtclass/index.md 入口与 myst.yml、README 同步
-- qtclass/index.md 与 vibe-coding.md 链接标注：Lite 改为可点击链接，摆摊游戏网址标注「量潮模拟经营游戏」
-- vibe-coding.md 末尾补客服渠道说明：仅邮箱咨询（class@quanttide.com），公众号、小红书等不提供客服
-- vibe-coding.md 恢复退款（写进服务模式）：4 号开课直播开始之前可退
-- vibe-coding.md 定为招生公告：标题改「量潮课堂AI编程招生公告」，开头加 12 月 1 期开班招生句，收款二维码改为课程群二维码
-- vibe-coding.md 服务模式调整：VIP 888 → 999 元，一对一安排在学习中，报名后随时可补差价升级
-- vibe-coding.md 取消退款：删除「正式开课之前可以退款」（操作成本高，不设退款）
-- vibe-coding.md 服务模式恢复时间表服务项目总结：99 元档列明开课与总结两次直播、两次进度验收、群内日常答疑
-- vibe-coding.md 补内容：学完的版本可上线、可写作品集；门槛写明（无需自备电脑与编程基础，有 workbuddy 账号即可）；服务模式写明自学免费、付费含教学，VIP 量化为专属服务群 + 最多 2 次一对一（每次 1 小时）
-- vibe-coding.md 按读者评审修正：时间表改有序列表；换皮改白话（改造游戏）；Phase 1 补「入门阶段前两课」；服务模式去重，VIP 注明具体安排报名时确认
-- vibe-coding.md 两处修正：报名邮箱改为付费渠道 class@quanttide.com（免费渠道沿用 class@quanttide.cn，两组分开）；班级表述改为「12 月第 1 期」
-- 合并 qtclass/public/index.md 至 vibe-coding.md：故事背景与助教机制并入「课程亮点和内容」节，单独定价口径并入末尾，删除 index.md；qtclass/index.md 链接与 myst.yml、README 同步
-- intro/product-beta.md 改名 product.md（myst 入口同步），修复三处表述：转型句去「艰难」并消「转型…转型」重复、收尾句「建设试错成本」改「降低试错成本和 AI 费用」、删「将会开始启动」冗余动词
-- 入口页主营业务口径修正（用户裁决：招聘不是业务、云是）：撤「量潮招聘」条，补「量潮云：AI 原生云服务」，与首段四业务口径对齐
-- 归位 context 草稿：default/brochure/product-beta.md（四 Lite 公测公告），入 intro/（myst 入口同步）
-- vibe-working-free 对齐免费页体例：标题补「招募免费学员」，申请节拆为主件成品（加粗）/认真读/一周三分去向三段，行话「底牌」改白话
-- 删除 vibe-teaching-free.md（AI教学下线，学员端已移除，宣传页随之撤下）
-- vibe-working-free 改招生中口径：AI办公首期开班（对齐 lite 班级），交付物随新第 1 课改《游戏部门运营简报》（四问+两栏），撤「尚未开班」「现状报告」旧表述
-- 新增 vibe-working-free.md、vibe-teaching-free.md（AI办公班、AI教学班宣传页）：两班未开班，申请节写明开班时公布窗口与限额、报名按「交成品」验收；myst 入口同步
-- 免费招募两页改申请要求：四问邮件改为「交成品」——按 Lite 第 1 课交上线网址 / 第一张图，正文只写怎么做出来的与卡在哪一步；免费学员不动手是本轮观察到的问题，入口改按结果验收
-- qtclass/public 改名与新增：free.md → vibe-coding-free.md、paid.md → vibe-coding-paid.md（git mv 留史），新增 vibe-creating-free.md（AI创意班免费招募，沿用「你会得到什么 / 如何申请」两节）；myst 入口与 index 引用同步
-- 重组 qtclass/public/ 课程页：删除 vibe-coding-free.md，vibe-coding-paid.md 更名 vibe-coding.md 并按「课程亮点和内容 / 班级及时间表 / 服务模式（含 VIP）/ 报名方式」四节重排（12 月班：99 元、VIP 888、最多 20 人，开课前可退款）；删除与 vibe-coding.md 重复的 paid.md；index.md 报名入口、myst.yml（新增 vibe-creating-free、vibe-working-free）、README 同步
-- 调整 qtclass/public/ 三页为 12 月班口径：一周课（12 月 1-3 号报名、4 号开课直播、7/10 号验收、11 号总结直播，晚于 4 号报名看录屏），课程内容为 Phase 1 课时 1-2，主卖点改为「不教语法、换皮摆摊游戏」，价格调整为 99 元（VIP 888），报名流程改为玩官方游戏、把理解发到 class@quanttide.com 后付款入群，开课前可退款，每期最多 20 人；free.md 免费学员页不动
-- 重构 qtclass/public.md 为 public/ 三页，统一为「你会得到什么 / 如何申请」两节招募文案：index.md 课程介绍与两种参与方式总览；free.md 免费学员招募（对象为在校生、报名通道 11 月 23 日起开放、一周试学三档去向（实训基地录取 / 留作免费学员 / 退出班级）、邮件访谈式申请，标题示例「AI编程+张三」）；paid.md 付费课程报名（基础 199 / VIP 888、无考核一个月到期为止、报名表单从公众号「阅读原文」进入）；qtclass/index.md 链接、myst.yml、README 同步
-- 新增 qtclass/index.md「招生方式」节：社会招生与校企合作两条渠道——自工作手册 org.md 归位仅保留招生与准入，运营职责与共同契约不再保留
-- 调整 qtclass/public.md 对外口径：付费学员（基础课程与 VIP）学习周期统一为 1 个月（免费体验仍为 1 周）；全文移除表格，价格、名额改为文字表述；删除内部管理信息（实训基地与公司归属、固定助教岗位、逐步提高付费比例策略）
-- 精简 qtclass/public.md：11 节合并为 5 节（这门课怎么上 / 你会得到什么 / 价格与周期 / 名额与报名 / 关于我们），141 行压至 61 行；合并重复的课程介绍、特色、实践项目三节，删除几乎全为「内测后公布」的课程计划节，招生政策/时间/报名三节合一；保留真实链接、价格、名额、报名窗口、免费生带人、报名邮箱六项关键信息
-- 扩充 qtclass/public.md 为完整招生文章：采用另一版文章的结构骨架（课程介绍/特色/实践项目/目标/计划/形式价格/招生政策/招生时间/报名方式/关于量潮课堂），只保留已确定事实——补上摆摊游戏真实链接 tycoon.game.quanttide.com、修正报名窗口为每月 20 日至次月 10 日、补回免费学员 1 周内完成并协助带人、VIP 次数时长与阶段计划等未定项标注内测后公布；去除「不是而是」句式与营销腔
-- 新增 qtclass/public.md（社会招生详情）：由 context/qtclass/brochure/public.md 草稿 1-3 整理而来——课程源自学员独立完成的「摆摊游戏」、基础课程 199 / VIP 888、免费 5 人（1 周）与付费 15 人（2 周或 1 个月）、每月一期最多 20 人、12 月首期、报名窗口 11/20–12/10；index.md 补入口链接，myst.yml 与 README 同步
-- 新增 qtclass/index.md（重写）：面向零基础读者的入门介绍——从课堂任务到真实工作的逐渐开放路径、学员独立完成的「摆摊游戏」与氛围编程标准课程招生、适合人群、报名邮箱 class@quanttide.cn；恢复 myst.yml 章节与 README 目录
-- 移除 qtclass/ 板块（合作方式篇）：最后一篇迁至 profile/qtclass/business/index.md，myst.yml 移除「量潮课堂」章节、README 移除目录行；宣传册不再设课堂板块
-- qtclass/business.md 更名为 index.md：课程档案全部归口 profile 后，合作方式成为宣传册课堂板块唯一入口，补齐板块 index.md；myst.yml 与 README 目录同步
-- 移除 qtclass/course/practise_ladder.md、production-intership.md：原样迁入 profile/qtclass/course/，myst.yml 移除导航；宣传册 qtclass 仅保留 business.md
-- 移除 qtclass/course/index.md（浙理工微专业课程体系详细叙事）：合并至 profile/qtclass/course/index.md，myst.yml 移除导航
-- 移除 qtclass/index.md（组织架构与治理口径）：组织管理部分迁至 handbook/qtclass/org.md，双系统与学员分层已由 handbook qtclass/index.md 与 learn/ 覆盖；宣传册 qtclass 仅保留对外三篇
-- 新增 qtclass/business.md：量潮课堂三种合作方式（G 校企合作/B 企业采购/C 个人课时），对外口径统一入口
-- 移除 qtclass/learn/ 两篇（paid 创始人一对一 Vibe Coding 页、free 招聘阻塞解释与免费报名建议）及随附素材：实为业务宣传页，迁图书馆仓作历史材料
-- 移除 qtrecurit 招聘宣传三篇：迁移至联盟宣传册仓（quanttide-brochure-of-innovation-alliance）
+# 更新日志
+
+本文档记录项目所有重要变更。格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)。
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-01
+
+### 新增
+
+- 首页：公司简介与主营业务（量潮数据 / 量潮课堂 / 量潮咨询 / 量潮云）
+- qtdata/：量潮数据板块——数据科研服务介绍（who / when / what）
+- qtclass/：量潮课堂板块——课堂介绍页（课程设计主线、门槛、成果核查、招生方式与报名方式）与合作方式页（G 校企合作 / B 企业培训与人才交付 / C 个人学习）
+- qtcloud/：量潮云板块——AI 原生云服务介绍页
+- qtconsult/：量潮咨询板块——咨询服务介绍（what / how）
+- MyST 文档站点：myst.yml 站点配置与 GitHub Pages 部署
